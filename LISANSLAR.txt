@@ -1,0 +1,9 @@
+RadYaz - kullanılan parçalar
+
+Powered by mihu. Canlı yazı modeli turkish-stt-66m-v2, © mihu (Hunters AI), mihu Community License 1.0.
+Model bu paketin içinde değildir, ilk açılışta huggingface.co/mihuai/turkish-stt-66m-v2 adresinden lisans metniyle birlikte iner.
+Lisans metni: ~/Library/Application Support/RadYaz/modeller/mihu/LICENSE
+
+Kesin metin modeli Whisper large-v3-turbo, © OpenAI, MIT. huggingface.co/mlx-community/whisper-large-v3-turbo adresinden iner.
+Yazı tipleri: Source Serif 4 ve Caveat, SIL Open Font License (uygulama/radyaz/arayuz/yazi içinde).
+Python ve kütüphanelerin lisansları kendi klasörlerindedir (python/lib/python3.15/site-packages/*.dist-info).
